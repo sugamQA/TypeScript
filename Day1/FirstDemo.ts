@@ -1,0 +1,1 @@
+console.log("Welcome to typescript")       //without converting the ts to js========>   tsx path
